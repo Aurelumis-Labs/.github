@@ -28,16 +28,15 @@ secure software delivery, infrastructure automation, and AI-powered workflows.
 
 | Project | What it is |
 |---|---|
-| [aurelumis-beacon](https://github.com/Aurelumis-Labs/aurelumis-beacon) | Governed DevOps intelligence platform — event-driven, with a Claude agent + MCP tooling, DORA metrics, tiered approvals, and an audit trail |
+| [aurelumis-beacon](https://github.com/Aurelumis-Labs/aurelumis-beacon) | Governed DevOps intelligence platform, early build. Today: signed GitHub webhook ingestion and event storage. Planned: Claude agent + MCP tooling, DORA metrics, tiered approvals, audit trail |
 | [azure-devops-governance-as-code](https://github.com/Aurelumis-Labs/azure-devops-governance-as-code) | Azure DevOps governance, policy, and standards expressed as code |
-| [azure-private-hybrid-blueprint](https://github.com/Aurelumis-Labs/azure-private-hybrid-blueprint) | Secure private / hybrid Azure landing-zone blueprint (Bicep) |
 | [aurelumis-labs-site](https://github.com/Aurelumis-Labs/aurelumis-labs-site) | The Aurelumis Labs site — [aurelumis-labs.netlify.app](https://aurelumis-labs.netlify.app/) |
 
 ### Principle
 
 > AI should increase confidence, not risk.
 
-Every agent and automation ships with guardrails: approval tiers, audit logging,
+Our design rule for every agent and automation is guardrails: approval tiers, audit logging,
 and human-in-the-loop by default.
 
 ### Stack
