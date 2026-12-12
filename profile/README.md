@@ -30,7 +30,7 @@ secure software delivery, infrastructure automation, and AI-powered workflows.
 |---|---|
 | [aurelumis-beacon](https://github.com/Aurelumis-Labs/aurelumis-beacon) | Governed DevOps intelligence platform, early build. Today: signed GitHub webhook ingestion and event storage. Planned: Claude agent + MCP tooling, DORA metrics, tiered approvals, audit trail |
 | [azure-devops-governance-as-code](https://github.com/Aurelumis-Labs/azure-devops-governance-as-code) | Azure DevOps governance, policy, and standards expressed as code |
-| [aurelumis-labs-site](https://github.com/Aurelumis-Labs/aurelumis-labs-site) | The Aurelumis Labs site — [aurelumis-labs.netlify.app](https://aurelumis-labs.netlify.app/) |
+| [aurelumis-labs-site](https://github.com/Aurelumis-Labs/aurelumis-labs-site) | The Aurelumis Labs site — [portfolio.aurelumislabs.ca](https://portfolio.aurelumislabs.ca/) |
 
 ### Principle
 
@@ -47,5 +47,5 @@ and human-in-the-loop by default.
 
 <p align="center">
   Founded & maintained by <a href="https://github.com/avinashpadaki1">Avinash Padaki</a> ·
-  <a href="https://aurelumis-labs.netlify.app/">Portfolio</a>
+  <a href="https://portfolio.aurelumislabs.ca/">Portfolio</a>
 </p>
